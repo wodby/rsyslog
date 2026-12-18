@@ -4,7 +4,7 @@ BASE_IMAGE_REPOSITORY := wodby/alpine
 BASE_IMAGE_VERSION_SUFFIX :=
 
 BASE_IMAGE_DIGEST_3.24 := sha256:fa89f3a0b3e55a94e7b457a735a12910e76558d06c155bbbde88dc04c3b96bd1
-BASE_IMAGE_DIGEST_3.24-r24 := sha256:fbba669ccee27a9e1231871a918b82f19b096162bc6b1471a57d26d8d08133ee
+BASE_IMAGE_DIGEST_3.24-r26 := sha256:3c08b4521f90124de4544971fac8ded304f4e8f915c1a90b6e868bca3deacfab
 
 # Fail before building when a version or variant has no reviewed pin.
 BASE_IMAGE = $(BASE_IMAGE_REPOSITORY):$(BASE_IMAGE_TAG)@$(or $(BASE_IMAGE_DIGEST_$(BASE_IMAGE_TAG)),$(error No base image digest for $(BASE_IMAGE_REPOSITORY):$(BASE_IMAGE_TAG); update base-images.mk))
